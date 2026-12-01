@@ -17,5 +17,9 @@ Relocatable OpenCode workspace for Pony development using Pony skills, EGM revie
 - `docs/EGM.md`: bounded review and resolution workflow
 - `docs/NATIVE-DEPS.md`: native requirements and container boundary
 - `tools/MCP.md`: Pony MCP tools and boundaries
+- `.opencode/skills/web-ui-ux/SKILL.md`: Pony-backed website UI/UX workflow
+- `.opencode/skills/desktop-ui/SKILL.md`: Pony desktop architecture and verification
+- `.opencode/skills/google-material-ui/references/ajax.md`: AJAX and progressive-enhancement guidance
+- `.opencode/skills/icon-svg-design/SKILL.md`: accessible icon and SVG workflow
 
 The launcher sets `TEAM_PONYLANG_ROOT` to its own directory. Temporary artifacts belong in `temp/`. Project source is independent of the bundle.

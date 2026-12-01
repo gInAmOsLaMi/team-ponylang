@@ -23,7 +23,7 @@ Do not claim every desktop environment when only a subset is tested. Expand the 
 - Keyboard-only navigation, focus visibility, accessible labels, and screen-reader behavior appropriate to the toolkit
 - Start, background work, cancel, close, reopen, forced error, and shutdown
 - Network offline/timeout behavior and file-permission failure
-- `go test -race ./...` for concurrent lifecycle code
+- The project's full Pony test suite plus focused actor, callback, FFI-lifetime, and shutdown tests
 - Production mode has no development remote debugging or unintended listener
 
 ## Packaging evidence

@@ -1,6 +1,6 @@
 ---
 name: Google Material UI
-description: Build professional web interfaces using Google Material Design 3 and Material Web Components, with responsive layout, accessibility, safe AJAX, and verified states. Load for Material-themed websites, Wails WebViews, and Material Web Component work.
+description: Build professional web interfaces using Google Material Design 3 and Material Web Components, with responsive layout, accessibility, safe AJAX, and verified states. Load for Material-themed websites, browser-based Pony interfaces, and Material Web Component work.
 compatibility: Material Design 3, HTML, CSS, JavaScript, WCAG 2.2
 ---
 

@@ -33,7 +33,7 @@
 
 ## Verification
 
-- `go test ./...` passes; `go vet ./...` and relevant race/lint checks pass.
+- The project's full Pony test suite and relevant lint/static checks pass.
 - Focused browser tests cover the primary workflow and each new state.
 - Keyboard, mobile, dark mode, reduced motion, error response, and failed-network behavior are checked.
 - Counterfactuals prove the new tests fail when the behavior is removed or broken; the source is restored and the clean suite passes.

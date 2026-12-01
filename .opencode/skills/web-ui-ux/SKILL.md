@@ -1,7 +1,7 @@
 ---
 name: Web UI/UX
-description: Build professional, accessible, responsive, secure, and performant websites or web applications with Go backends, templ, htmx, modern CSS, or a rich JavaScript front end. Load for website UI/UX architecture, design systems, implementation, review, and browser testing.
-compatibility: Go, HTML, CSS, JavaScript, WCAG 2.2, OpenCode V2
+description: Build professional, accessible, responsive, secure, and performant websites or web applications with Pony backends, server-rendered HTML, htmx, modern CSS, or a rich JavaScript front end. Load for website UI/UX architecture, design systems, implementation, review, and browser testing.
+compatibility: Pony, HTML, CSS, JavaScript, WCAG 2.2, OpenCode V2
 ---
 
 # Web UI/UX
@@ -18,7 +18,7 @@ Read `references/stack.md` for architecture choices and `references/checklist.md
 4. **Build a design system.** Define color, typography, spacing, sizing, borders, elevation, breakpoints, light/dark themes, focus, and reduced motion as tokens. `assets/tokens.css` is a starting point, not a mandated visual style.
 5. **Implement every component state.** Include default, hover, focus-visible, active, disabled, loading, empty, error, and success states where applicable. Preserve focus and user input during updates.
 6. **Apply security at the server.** Validate input, authorize mutations, use CSRF protection for cookie-authenticated changes, escape output, restrict script sources, and set deliberate security headers. Hidden controls are not authorization.
-7. **Verify at real boundaries.** Test Go handlers and rendering, then browser behavior with keyboard, mobile viewport, zoom, dark mode, reduced motion, network failure, and relevant browsers. Include automated accessibility checks plus human review.
+7. **Verify at real boundaries.** Test Pony request handlers and rendering, then browser behavior with keyboard, mobile viewport, zoom, dark mode, reduced motion, network failure, and relevant browsers. Include automated accessibility checks plus human review.
 8. **Record evidence.** Keep screenshots, browser tests, accessibility results, performance measurements, and known limitations with the project. Do not claim WCAG conformance from an automated scan alone.
 
 ## Non-negotiables
@@ -30,4 +30,4 @@ Read `references/stack.md` for architecture choices and `references/checklist.md
 - Do not insert untrusted HTML with `innerHTML`. Prefer contextual escaping or DOM text APIs.
 - Do not require JavaScript for basic reading or form completion unless the product requirement explicitly justifies it.
 - Measure performance and responsiveness on the target devices. Do not claim speed from bundle size or framework choice alone.
-- Run the Go test suite, race detector where relevant, browser tests, and focused counterfactuals before completion.
+- Run the project's Pony test suite, browser tests, and focused counterfactuals before completion.

@@ -30,6 +30,7 @@ Load `pony-skills` at the start of work in a Pony project. Load `pony-ref` befor
 | General desktop UI | `desktop-ui` |
 | Research and evidence collection | `web-research` |
 | Google Material Design 3 and AJAX | `google-material-ui` |
+| Icons and SVG assets | `icon-svg-design` |
 
 ## EGM route
 

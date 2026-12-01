@@ -101,12 +101,11 @@ fi
   printf '# Pony source manifest\n\n'
   printf 'Generated on %s. Existing checkouts are preserved; missing sources are cloned with depth 1.\n\n' "$(date -u +%F)"
   printf '| Source | Commit |\n|---|---|\n'
-  for name in ponyc corral opencode-egm material-web; do
-    printf '| %s | `%s` |\n' "$name" "$(git -C "$repo_root/$name" rev-parse HEAD)"
-  done
-  if [ -d "$HOME/llm-skills/.git" ]; then
-    printf '| llm-skills | `%s` |\n' "$(git -C "$HOME/llm-skills" rev-parse HEAD)"
-  fi
+  while IFS=$'\t' read -r kind name url commit; do
+    if [ "$kind" = "repo" ] && [ -d "$repo_root/$name/.git" ]; then
+      printf '| %s | `%s` |\n' "$name" "$(git -C "$repo_root/$name" rev-parse HEAD)"
+    fi
+  done < <(tail -n +2 "$root/docs/source-repositories.tsv")
   printf '\n## Additional ecosystem checkouts\n\n'
   for source in "$root/ponylang-coding-source"/*; do
     if [ -d "$source/.git" ]; then

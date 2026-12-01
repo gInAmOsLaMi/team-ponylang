@@ -1,10 +1,10 @@
 ---
-name: Team Test Environment
+name: Pony Test Environment
 description: Build and use the Team PonyLang reproducible test environment, run project tests with the exact checked-in Pony toolchain, or validate the relocatable installer. Use this skill for reproducible Pony test confirmation, the shared Fedora image, or the team installer.
 compatibility: Linux x86-64, Docker with Compose v2, Bash
 ---
 
-# Team test environment
+# Pony test environment
 
 Use the checked-in archive and shared image instead of downloading an unverified Pony image or substituting another compiler.
 

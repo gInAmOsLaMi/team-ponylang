@@ -1,40 +1,35 @@
-# Desktop framework choices
+# Desktop architecture choices
 
-Verified from official sources on 2026-12-01. Check current releases and native prerequisites before choosing or installing a toolkit.
+This bundle does not verify a Pony desktop toolkit binding. Confirm the current upstream project, license, maintenance state, native prerequisites, and Pony interoperability before choosing an architecture.
 
-## Wails v3
+## Browser interface with a Pony backend
 
-Official site: https://wails.io/
+Use a browser or installable web application when the workflow does not require native window integration. A verified Pony HTTP library serves the interface and API. Apply `web-ui-ux`, `google-material-ui`, and `icon-svg-design` to the front end.
 
-Wails v3.0.0 is the documented stable desktop release for Windows, macOS, and Linux. It combines Go services with a web front end in the operating system's WebView. The documentation describes in-memory IPC without a required localhost server, native menus/tray/dialogs, packaging, and support for common web frameworks.
+This approach reuses browser accessibility and testing tools. It does not by itself provide native menus, tray integration, an embedded WebView, or offline installation. Do not describe a browser page as a native desktop shell.
 
-Choose Wails when the application benefits from shared web UI components, `web-ui-ux`, or existing front-end expertise. The default Linux stack requires GTK 4 and WebKitGTK 6.0; older WebKit2GTK 4.1 systems need a separately verified legacy `-tags gtk3` build. Do not assume identical WebView behavior across operating systems. Test native dependencies, Wayland and X11 behavior, accessibility, focus, scaling, and production remote-debugging settings.
+## Native toolkit through a verified Pony binding or C FFI
 
-## Fyne
+Use a native toolkit when native widgets, operating-system integration, or offline desktop behavior is a primary requirement. A spike must verify:
 
-Official site and docs: https://fyne.io/ and https://docs.fyne.io/
+- toolkit initialization and shutdown on the intended thread;
+- event callbacks into Pony without invalid reference-capability or ownership assumptions;
+- Pony object lifetimes while native code retains pointers;
+- native resource destruction and error propagation;
+- text input, accessibility, scaling, clipboard, dialogs, and window lifecycle;
+- native library discovery, linking, and packaging on every claimed target.
 
-Fyne provides a Go-native cross-platform widget toolkit without a web runtime or JavaScript. Its docs cover application lifecycle, goroutines, testing, packaging, accessibility APIs, themes, and Wayland/X11 window contexts.
+Read the Pony C FFI and FFI resource-lifecycle references in `pony-ref` before implementing the boundary. A successful function call is not evidence that callback lifetimes or shutdown are correct.
 
-Choose Fyne for a conventional Go-only desktop application with standard widgets and data binding. Use its documented UI update and testing APIs rather than creating a separate thread model.
+## Embedded WebView through a verified binding
 
-## Gio
-
-Official site and Linux requirements: https://gioui.org/ and https://gioui.org/doc/install/linux
-
-Gio provides immediate-mode, cross-platform Go GUIs with a small platform dependency surface. Linux requirements include Wayland, X11, xkbcommon, GLES, and EGL. Build tags can disable X11 or Wayland support.
-
-Choose Gio for custom rendering, animation, or immediate-mode UI that justifies its additional layout, accessibility, and widget work. Do not select it merely for perceived performance; measure the actual application.
-
-## GTK / libadwaita
-
-Choose a GNOME-native toolkit only when GNOME integration and libadwaita presentation are primary requirements. A separate Windows frontend, a larger native dependency chain, or additional portability work may be necessary. Do not describe a GTK-only implementation as universally native across Windows and every Linux desktop.
+Use an embedded WebView only when web UI reuse and a native application shell are both required. Verify the WebView's Pony binding or C API, UI-thread rules, navigation restrictions, IPC validation, remote debugging controls, cookie/storage behavior, and platform packaging. Apply the web security controls as well as the native lifecycle checks.
 
 ## Default selection
 
-- **Shared web UI or web-team delivery:** Wails v3.
-- **Go-only standard desktop application:** Fyne.
-- **Custom immediate-mode graphics:** Gio.
-- **GNOME-specific native application:** GTK/libadwaita, with portability costs explicitly accepted.
+- **Browser workflow without native shell requirements:** Pony HTTP backend plus the smallest suitable front end.
+- **Native operating-system integration:** a verified native binding or a focused C FFI spike before committing to implementation.
+- **Web UI inside a native shell:** a verified WebView binding with separate native and browser security tests.
+- **No verified binding or FFI evidence:** record desktop support as unresolved rather than substituting a toolkit for another language.
 
 The default is a starting hypothesis, not a substitute for an architecture decision and a small platform spike.

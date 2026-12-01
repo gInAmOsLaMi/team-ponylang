@@ -26,7 +26,7 @@ For a new or empty installation prefix:
 
 The default installer also installs native build dependencies through `apt`, `dnf`, `pacman`, `zypper`, or `apk`. Use `--skip-system-deps` to leave the host unchanged and `--skip-sources` to avoid cloning missing repositories.
 
-Start OpenCode through the launcher so all paths resolve relative to the installation:
+Start OpenCode through the launcher so all paths resolve relative to the installation. The launcher uses an isolated OpenCode server so the background service does not discard the bundle-root environment variable:
 
 ```sh
 ./team-ponylang
@@ -52,8 +52,10 @@ make protocol-check
 - A Fedora 45 test-confirmation image for reproducible checks when Docker is available
 - Relocatable installer, launcher, process documents, and assignment logs
 - `web-research` for saving cited research under `research/`
-- `web-ui-ux` and `desktop-ui` for general website and desktop UI work
-- `google-material-ui` for Google Material Design 3, Material Web Components, and safe AJAX behavior
+- [`web-ui-ux`](.opencode/skills/web-ui-ux/SKILL.md) for Pony-backed websites and browser applications
+- [`desktop-ui`](.opencode/skills/desktop-ui/SKILL.md) for verified Pony native, FFI, WebView, and browser-based desktop architectures
+- [`google-material-ui`](.opencode/skills/google-material-ui/SKILL.md) for Material Design 3, with an [AJAX helper](.opencode/skills/google-material-ui/assets/ajax.js) and [AJAX guidance](.opencode/skills/google-material-ui/references/ajax.md)
+- [`icon-svg-design`](.opencode/skills/icon-svg-design/SKILL.md) for accessible icons and SVG assets
 - `ponylang-coding-source` for local Pony API and ecosystem reference sources
 
 Read `PROCESS.md` before development and `TEAMPONYLANG.md` for team assignments. See `docs/INSTALL.md`, `docs/NATIVE-DEPS.md`, and `docs/STATUS.md` for current requirements and verified results.

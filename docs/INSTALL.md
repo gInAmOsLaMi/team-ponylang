@@ -44,7 +44,7 @@ The default installer also installs native dependencies through `apt`, `dnf`, `p
 ./team-ponylang
 ```
 
-The launcher sets `TEAM_PONYLANG_ROOT` and adds the packaged compiler tools to `PATH`. OpenCode uses the root variable for skills, EGM, and the Pony MCP paths, so the bundle can be moved between users and distributions.
+The launcher sets `TEAM_PONYLANG_ROOT` and adds the packaged compiler tools to `PATH`. It starts an isolated OpenCode server so environment substitution uses the bundle root instead of the shared server's environment. OpenCode uses the root variable for skills, EGM, and the Pony MCP paths, so the bundle can be moved between users and distributions.
 
 ## Validate
 

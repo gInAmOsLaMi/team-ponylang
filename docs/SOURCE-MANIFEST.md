@@ -1,14 +1,19 @@
 # Pony source manifest
 
-Generated on 2026-12-01. Existing checkouts are preserved; missing sources are cloned with depth 1.
+Generated on 2026-12-02. Existing checkouts are preserved; missing sources are cloned with depth 1.
 
 | Source | Commit |
 |---|---|
-| ponyc | `a94e6eae498bfc8245fa680fa248cde761be1e0f` |
 | corral | `24331edaf9cbbfb7a4dd61836d67261022eab2fa` |
-| opencode-egm | `17e5cdb28cd4225f2153e280afefecd51e7f369f` |
-| material-web | `875a8b6b8827de2efdd51fc0c387c90b9954404a` |
+| htmx | `fa978b24e75fb03c137bf2cdae4fef0e711cf8a1` |
 | llm-skills | `14fe449e2d85481873b4d156067207820e0ea209` |
+| material-web | `875a8b6b8827de2efdd51fc0c387c90b9954404a` |
+| opencode-egm | `17e5cdb28cd4225f2153e280afefecd51e7f369f` |
+| ponyc | `a94e6eae498bfc8245fa680fa248cde761be1e0f` |
+| react | `61aa00df822d0eb76d0362eb8b6fdd3527693efe` |
+| tailwindcss | `9b2c925c19aae46ff4f9cf54a2fa6d2dbac7fa19` |
+| TypeScript | `1e4744d68260a7cb91b62b12edc3f6a2187faaf1` |
+| vite | `841132ea38d02036bf436375357779af51a68ce5` |
 
 ## Additional ecosystem checkouts
 

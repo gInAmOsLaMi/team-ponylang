@@ -7,7 +7,7 @@
 - Load `team-ponylang` for work that uses this bundle's development process.
 - Use EGM for one bounded design review and one resolve before implementation. Do not turn a component review into an open-ended review loop.
 - Load `web-research` for research tasks and save cited results under `research/`. Use `ponylang-coding-source` for local Pony reference sources before web research.
-- Load `web-ui-ux` for general website UI/UX and `desktop-ui` for desktop application work. Load `google-material-ui` for Google Material Design 3 and safe AJAX behavior.
+- Load `web-ui-ux` for general website UI/UX and `desktop-ui` for desktop application work. Load `google-material-ui` for Google Material Design 3 and safe AJAX behavior. Load `icon-svg-design` for icons and SVG assets.
 
 ## Scope
 
