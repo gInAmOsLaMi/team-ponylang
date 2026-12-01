@@ -1,5 +1,14 @@
 # Team PonyLang status
 
+## Publication
+
+- Repository: https://github.com/gInAmOsLaMi/team-ponylang
+- Author: **Albert L. Delima aka gInAmOs LaMi**
+- License: **BSD-2-Clause**
+- Published commit: `0271178` on `main`
+- The compatible compiler archive is tracked with Git LFS.
+- `ACKNOWLEDGMENTS.md` lists 44 upstream projects and their license/attribution boundary.
+
 ## Bundle created and verified
 
 Team PonyLang was created on 2026-12-01 at the relocatable path selected by the installer. The launcher sets `TEAM_PONYLANG_ROOT` to its own directory, and no user home directory is embedded in the bundle configuration.

@@ -58,9 +58,13 @@ make protocol-check
 
 Read `PROCESS.md` before development and `TEAMPONYLANG.md` for team assignments. See `docs/INSTALL.md`, `docs/NATIVE-DEPS.md`, and `docs/STATUS.md` for current requirements and verified results.
 
+## Acknowledgments
+
+See [ACKNOWLEDGMENTS.md](ACKNOWLEDGMENTS.md) for the upstream projects and their sources.
+
 ## Author
 
-**gInAmOs LaMi** — Project maintainer.
+**Albert L. Delima aka gInAmOs LaMi** — Project maintainer.
 
 ## Boundaries
 

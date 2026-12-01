@@ -7,7 +7,7 @@
 
 ## Engkanto team
 
-Subagents use water-associated Visayas and Mindanao engkanto codenames. At most two coding agents run concurrently, with disjoint file ownership. New subagents use only the configured `subagent1`–`subagent4` models, never primary Kimi K3.1 Pro. They may use web search when local sources are insufficient. Retry transient model/API/RPM failures one at a time after 90 seconds without duplicate sessions or tight retry loops.
+Subagents use water-associated Visayas and Mindanao engkanto codenames. At most two coding agents run concurrently, with disjoint file ownership. New subagents use only the configured `subagent1`–`subagent4` models; never use primary model. They may use web search when local sources are insufficient. Retry transient model/API/RPM failures one at a time after 90 seconds without duplicate sessions or tight retry loops.
 
 Store temporary probes, logs, backups, and scratch artifacts under `$TEAM_PONYLANG_ROOT/temp`, never `/tmp`. There are no scheduled work breaks.
 

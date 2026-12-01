@@ -29,7 +29,7 @@ Use the project's Makefile and documented commands when they differ. Do not run 
 ## Team conventions
 
 - At most two coding subagents run concurrently, with disjoint file ownership.
-- New subagents use only `subagent1`–`subagent4`, never primary Kimi K3.1 Pro. Web search is allowed when local sources are insufficient.
+- New subagents use only `subagent1`–`subagent4`; never use primary model. Web search is allowed when local sources are insufficient.
 - Record assignments and outcomes in the project's `.opencode/agent-log.md` and `TEAMPONYLANG.md`.
 - Store temporary probes, logs, backups, and scratch files under `$TEAM_PONYLANG_ROOT/temp`, never `/tmp`.
 - Run `tools/ensure-pony-sources.sh` when sources are missing. It preserves existing checkouts and does not install system packages. Run `install-team-ponylang.sh` for full setup or `--skip-system-deps` to leave the host unchanged.
