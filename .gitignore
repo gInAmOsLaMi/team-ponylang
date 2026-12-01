@@ -1,0 +1,28 @@
+# Generated build and smoke-test artifacts
+/temp/
+build/
+/dist/
+/tools/bin/
+/tools/test-confirmation/dist/backup-previous/
+**/__pycache__/
+*.pyc
+
+# Extracted compiler runtime and large dependency trees
+/tools/test-confirmation/.toolchain/
+**/node_modules/
+
+# Third-party source checkouts restored by URL and commit
+/repo/
+/ponylang-coding-source/
+
+# Credentials and sensitive local state
+**/.env
+**/.env.*
+*.pem
+*.key
+*.dump
+*.log
+
+# Editor and OS files
+.DS_Store
+*~

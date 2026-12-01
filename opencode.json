@@ -1,0 +1,25 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": [
+    {
+      "package": "{env:TEAM_PONYLANG_ROOT}/repo/opencode-egm"
+    }
+  ],
+  "skills": [
+    "{env:TEAM_PONYLANG_ROOT}/.opencode/skills"
+  ],
+  "mcp": {
+    "servers": {
+      "pony-dev": {
+        "type": "local",
+        "command": [
+          "python3",
+          "{env:TEAM_PONYLANG_ROOT}/tools/pony_dev_mcp.py"
+        ]
+      }
+    }
+  },
+  "experimental": {
+    "subagent_depth": 2
+  }
+}

@@ -1,0 +1,13 @@
+name: teampanylang-test-confirmation
+
+services:
+  pony:
+    build: .
+    image: teampanylang/test-confirmation:0.78.2
+    working_dir: /work/project
+    volumes:
+      - ${PROJECT_HOST_DIR:-../../examples/teamcheck}:/work/project
+    command:
+      - bash
+      - -c
+      - ${TEST_COMMAND:-mkdir -p /work/project/build && ponyc -o /work/project/build -b teamcheck . && /work/project/build/teamcheck --sequential}

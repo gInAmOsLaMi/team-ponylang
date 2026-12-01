@@ -1,0 +1,21 @@
+# Team PonyLang
+
+Relocatable OpenCode workspace for Pony development using Pony skills, EGM review/resolve, bounded delegation, and explicit test evidence.
+
+## Start here
+
+- `README.md`: setup and usage
+- `PROCESS.md`: development and verification cycle
+- `TEAMPONYLANG.md`: team roles and assignments
+- `AGENTS.md`: inherited agent instructions
+- `docs/INSTALL.md`: installation and relocation
+- `docs/STATUS.md`: verified bundle status
+
+## Reference
+
+- `docs/SKILLS.md`: Pony and EGM skill routing
+- `docs/EGM.md`: bounded review and resolution workflow
+- `docs/NATIVE-DEPS.md`: native requirements and container boundary
+- `tools/MCP.md`: Pony MCP tools and boundaries
+
+The launcher sets `TEAM_PONYLANG_ROOT` to its own directory. Temporary artifacts belong in `temp/`. Project source is independent of the bundle.
